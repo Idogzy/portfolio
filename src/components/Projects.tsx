@@ -7,7 +7,7 @@ import marioWishesImage from '../assets/projects/mario-wishes.png'
 import asciiArtImage from '../assets/projects/ascii-art.png'
 import asciiArtNeumorphImage from '../assets/projects/ascii-art-neumorph.png'
 import goReloadedImage from '../assets/projects/go-reloaded.png'
-import bankCliImage from '../assets/projects/bank-cli.png'
+import mariobankImage from '../assets/projects/mariobank.png'
 import todoListCliImage from '../assets/projects/todo-list-cli.png'
 import caesarCipherCliImage from '../assets/projects/caesar-cipher-cli.png'
 
@@ -64,7 +64,8 @@ const projects = [
         title: 'Bank',
         description: 'A command-line banking application built with Python.',
         technologies: ['Python'],
-        image: bankCliImage,
+        image: mariobankImage,
+        demo: 'https://bank-api-yey2.onrender.com/app',
         github: 'https://github.com/Idogzy/bank',
     },
     {
