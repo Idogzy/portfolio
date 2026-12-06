@@ -1,86 +1,42 @@
 import { useRef } from 'react'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 
-import sudokuImage from '../assets/projects/sudoku.png'
+import customerFeedbackAnalyzerImage from '../assets/projects/customer-feedback-analyzer.png'
 import marioblogImage from '../assets/projects/marioblog.png'
-import marioWishesImage from '../assets/projects/mario-wishes.png'
-import asciiArtImage from '../assets/projects/ascii-art.png'
-import asciiArtNeumorphImage from '../assets/projects/ascii-art-neumorph.png'
-import goReloadedImage from '../assets/projects/go-reloaded.png'
 import mariobankImage from '../assets/projects/mariobank.png'
-import todoListCliImage from '../assets/projects/todo-list-cli.png'
-import caesarCipherCliImage from '../assets/projects/caesar-cipher-cli.png'
+import storyBlogImage from '../assets/projects/story-blog.png'
 
 const projects = [
     {
-        title: 'Sudoku Solver',
-        description: 'A web-based Sudoku solver.',
-        technologies: ['Go', 'JavaScript'],
-        image: sudokuImage,
-        demo: 'https://sudoku-solver-1-bkw0.onrender.com/',
-        github: 'https://github.com/Idogzy/sudoku-solver',
-    },
-    {
-        title: 'Marioblog',
-        description: 'A blog application built with Go.',
-        technologies: ['Php'],
-        image: marioblogImage,
-        demo: 'https://marioblog.onrender.com',
-        github: 'https://github.com/Idogzy/marioblog',
-    },
-    {
-        title: 'Mario Wishes',
-        description: 'A web project built and deployed on Render.',
-        technologies: ['Web'],
-        image: marioWishesImage,
-        demo: 'https://mario-wishes.onrender.com',
-        github: 'https://github.com/Idogzy/birthday-wishes',
-    },
-    {
-        title: 'ASCII Art',
-        description: 'An ASCII art web application.',
-        technologies: ['Go', 'HTML', 'CSS', 'Javascript'],
-        image: asciiArtImage,
-        demo: 'https://ascii-art-dockerize.onrender.com/',
-        github: 'https://github.com/Idogzy/ascii-art-web-docker',
-    },
-    {
-        title: 'ASCII Art Web',
-        description: 'A web version of the ASCII art generator.',
-        technologies: ['Go', 'HTML', 'CSS', 'Javascript'],
-        image: asciiArtNeumorphImage,
-        demo: 'https://ascii-art-web-docker.onrender.com/',
-        github: 'https://github.com/Idogzy/ascii-art-dockerize',
-    },
-    {
-        title: 'Go-Reloaded',
-        description: 'A text transformation web application built with Go.',
-        technologies: ['Go', 'HTML', 'CSS'],
-        image: goReloadedImage,
-        demo: 'https://go-reloaded-maak.onrender.com',
-        github: 'https://github.com/Idogzy/go-reloaded',
-    },
-    {
-        title: 'Bank',
-        description: 'A command-line banking application built with Python.',
-        technologies: ['Python'],
+        title: 'Bank API',
+        description: 'A FastAPI banking application for account registration, balances, deposits, withdrawals, transfers, and transaction history, backed by PostgreSQL or SQLite.',
+        technologies: ['Python', 'FastAPI', 'PostgreSQL', 'SQLite'],
         image: mariobankImage,
-        demo: 'https://bank-api-yey2.onrender.com/app',
-        github: 'https://github.com/Idogzy/bank',
+        github: 'https://github.com/Idogzy/bank-api',
     },
     {
-        title: 'Todo List',
-        description: 'A command-line todo list application.',
-        technologies: ['Python'],
-        image: todoListCliImage,
-        github: 'https://github.com/Idogzy/todo-list',
+        title: 'Story Blog',
+        description: 'A Flask blog for publishing and browsing stories, with an authenticated admin dashboard for managing posts and featured images.',
+        technologies: ['Python', 'Flask', 'SQLite'],
+        image: storyBlogImage,
+        demo: 'https://story-blog-cs4a.onrender.com/',
+        github: 'https://github.com/Idogzy/story-blog',
     },
     {
-        title: 'Caesar Cipher',
-        description: 'A command-line Caesar cipher implementation.',
-        technologies: ['Python'],
-        image: caesarCipherCliImage,
-        github: 'https://github.com/Idogzy/caesar-cipher',
+        title: 'Customer Feedback Analyzer',
+        description: 'A collaborative Flask application that collects categorized customer feedback, applies rule-based sentiment and topic analysis, and presents feedback analytics.',
+        technologies: ['Python', 'Flask', 'PostgreSQL'],
+        image: customerFeedbackAnalyzerImage,
+        demo: 'https://customer-feedback-analyzer-two.vercel.app/',
+        github: 'https://github.com/Idogzy/customer-feedback-analyzer',
+    },
+    {
+        title: 'Mario Blog',
+        description: 'A Go-powered blog for publishing posts, with reader comments and reactions and an admin panel for post and profile management; content is stored in JSON files.',
+        technologies: ['Go', 'HTML', 'CSS'],
+        image: marioblogImage,
+        demo: 'https://marioblog.onrender.com/',
+        github: 'https://github.com/Idogzy/marioblog',
     },
 ]
 
